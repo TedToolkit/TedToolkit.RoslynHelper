@@ -239,4 +239,4 @@ Empty `TryStatement`, `CatchClause`, and `FinallyClause` bodies always emit `{}`
 
 ## License
 
-LGPL-3.0-or-later.
+MIT.

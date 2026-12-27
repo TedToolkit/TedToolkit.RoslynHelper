@@ -81,4 +81,4 @@ When updating documentation for this repository:
 
 ## License
 
-Licensed under [LGPL-3.0-or-later](COPYING.LESSER).
+Licensed under [MIT](LICENSE).
