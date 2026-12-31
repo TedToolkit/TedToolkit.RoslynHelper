@@ -21,6 +21,13 @@ jobs:
     permissions:
       contents: write
       id-token: write
+    env:
+      BUILD_GENERATOR_PROJECT: ${{ vars.BUILD_GENERATOR_PROJECT }}
+      BUILD_SOLUTION: ${{ vars.BUILD_SOLUTION }}
+      BUILD_TEST_PROJECTS: ${{ vars.BUILD_TEST_PROJECTS }}
+      BUILD_TEST_FRAMEWORK: ${{ vars.BUILD_TEST_FRAMEWORK }}
+      BUILD_PACK_PROJECTS: ${{ vars.BUILD_PACK_PROJECTS }}
+      BUILD_CONFIGURATION: ${{ vars.BUILD_CONFIGURATION || 'Release' }}
     steps:
       - uses: TedToolkit/TedToolkit/.github/actions/publish-nuget@d6bb5f60256d6f922b0d0a2a398e6022242e34ae
         with:
